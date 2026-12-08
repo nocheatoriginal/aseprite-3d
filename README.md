@@ -48,7 +48,7 @@ model with **Sprite → Poly 3D → 3D View**.
 
 ## The 3D tab
 
-![The 3D tab of island.3d.aseprite with the Poly 3D panel](docs/images/aseprite-ui.png)
+![The 3D tab of island.3d.aseprite with the Poly 3D panel](preview.png)
 
 The model opens in a normal Aseprite tab (`island · 3D`), next to its texture file.
 
@@ -135,17 +135,6 @@ gives small, detailed parts more pixels.
 
 Tested with Unity 6 (6000.3).
 
-### On the web (three.js)
-
-The `.glb` export loads straight into three.js with `GLTFLoader`. Set
-`texture.magFilter = THREE.NearestFilter` for a pixel look. Because every object is a named
-node, you can make single objects interactive. For example, this interactive home office has
-lamps that switch on, a laptop lid that closes and drawers that open:
-
-| Night | Day |
-|---|---|
-| ![](docs/images/web-night.png) | ![](docs/images/web-day.png) |
-
 ## For AI agents (Aseprite MCP)
 
 Any layer named `@p3d <commands>` is run by the extension. Separate several commands with `;`.
@@ -228,4 +217,4 @@ voxel3d/           Bonus: the earlier voxel plugin (see below)
 
 ---
 
-Made by [nocheatoriginal](https://nocheatoriginal.github.io/)
+Made by [nocheatoriginal](https://nocheatoriginal.github.io/) and Claude (Opus-5.5 Medium)
