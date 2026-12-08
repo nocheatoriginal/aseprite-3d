@@ -1,0 +1,11 @@
+{
+  "name": "voxel3d",
+  "displayName": "Voxel 3D",
+  "description": "Model 3D pixel art (voxels) inside Aseprite: 3D editor, pixel-art renderer (iso, RPG, turntables, 4/8 directions) and export to .obj (Unity), .gltf and MagicaVoxel .vox.",
+  "version": "1.0.0",
+  "author": { "name": "nocheatoriginal", "url": "https://github.com/nocheatoriginal" },
+  "categories": ["Scripts"],
+  "contributes": {
+    "scripts": [{ "path": "./voxel3d.lua" }]
+  }
+}

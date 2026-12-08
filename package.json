@@ -1,0 +1,14 @@
+{
+  "name": "aseprite-poly3d",
+  "private": true,
+  "type": "module",
+  "description": "Poly 3D – low-poly 3D modelling inside Aseprite (dev tools & build scripts)",
+  "scripts": {
+    "dist": "cd poly3d && rm -f ../dist/poly3d.aseprite-extension && zip -q ../dist/poly3d.aseprite-extension package.json *.lua && cd ../voxel3d && rm -f ../dist/voxel3d.aseprite-extension && zip -q ../dist/voxel3d.aseprite-extension package.json *.lua",
+    "build-model": "node tools/poly-build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@pebbly/aseprite-ai-artist": "^0.8.2"
+  }
+}

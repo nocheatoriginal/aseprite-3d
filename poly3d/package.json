@@ -1,0 +1,9 @@
+{
+  "name": "poly3d",
+  "displayName": "Poly 3D",
+  "description": "Low-poly 3D modelling inside Aseprite: *.3d.aseprite files open as a live 3D canvas you paint on with any Aseprite tool, Blender-like object/edit modes (extrude, inset, loop cut...), automatic pixel-perfect UVs, paint directly on the model with Aseprite brushes, render to pixel-art sprites and export .obj for Unity.",
+  "version": "1.1.0",
+  "author": { "name": "nocheatoriginal", "url": "https://github.com/nocheatoriginal" },
+  "categories": ["Scripts"],
+  "contributes": { "scripts": [{ "path": "./poly3d.lua" }] }
+}

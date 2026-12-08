@@ -1,0 +1,28 @@
+# Examples & personal scenes (models, renders, web viewer) – not published
+examples/
+
+# Private / local files
+.env
+.env.*
+*.local
+*.local.*
+.claude/
+CLAUDE.md
+private/
+notes/
+
+# Dependencies & logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Aseprite / test leftovers
+*.aseprite-backup
+tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
